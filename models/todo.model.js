@@ -11,5 +11,3 @@ const todoShema = new mongoose.Schema(
 
 const Todo = mongoose.model("Todo", todoShema);
 export default Todo;
-
-//01159062528===>
