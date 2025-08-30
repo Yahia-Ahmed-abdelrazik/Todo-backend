@@ -1,0 +1,15 @@
+import mongoose from "mongoose";
+
+const todoShema = new mongoose.Schema(
+  {
+    title: { type: String, required: true },
+    description: { type: String, required: true },
+    completed: { type: Boolean, default: false },
+  },
+  { timestamps: true }
+);
+
+const Todo = mongoose.model("Todo", todoShema);
+export default Todo;
+
+//01159062528===>
